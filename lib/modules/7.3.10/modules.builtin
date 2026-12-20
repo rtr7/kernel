@@ -87,12 +87,12 @@ kernel/lib/crc/crc16.ko
 kernel/lib/crc/crc-ccitt.ko
 kernel/lib/crc/crc32.ko
 kernel/lib/crypto/libcryptoutils.ko
+kernel/lib/crypto/libgf128hash.ko
 kernel/lib/crypto/libaes.ko
 kernel/lib/crypto/libarc4.ko
 kernel/lib/crypto/libchacha.ko
 kernel/lib/crypto/libchacha20poly1305.ko
 kernel/lib/crypto/libcurve25519.ko
-kernel/lib/crypto/libgf128hash.ko
 kernel/lib/crypto/libmd5.ko
 kernel/lib/crypto/libpoly1305.ko
 kernel/lib/crypto/libsha1.ko
