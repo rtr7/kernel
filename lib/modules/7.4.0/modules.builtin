@@ -47,7 +47,6 @@ kernel/crypto/crypto_algapi.ko
 kernel/crypto/aead.ko
 kernel/crypto/geniv.ko
 kernel/crypto/crypto_skcipher.ko
-kernel/crypto/bpf_crypto_skcipher.ko
 kernel/crypto/seqiv.ko
 kernel/crypto/echainiv.ko
 kernel/crypto/crypto_hash.ko
@@ -172,6 +171,7 @@ kernel/drivers/iommu/generic_pt/fmt/iommu_x86_64.ko
 kernel/drivers/iommu/iova.ko
 kernel/drivers/gpu/buddy.ko
 kernel/drivers/gpu/drm/drm.ko
+kernel/drivers/gpu/drm/drm_panel.ko
 kernel/drivers/gpu/drm/drm_panel_orientation_quirks.ko
 kernel/drivers/gpu/drm/drm_buddy.ko
 kernel/drivers/gpu/drm/drm_shmem_helper.ko
@@ -211,6 +211,7 @@ kernel/drivers/net/macvlan.ko
 kernel/drivers/net/mii.ko
 kernel/drivers/net/netconsole.ko
 kernel/drivers/net/phy/mdio_bus.ko
+kernel/drivers/net/phy/phylink.ko
 kernel/drivers/net/phy/libphy.ko
 kernel/drivers/net/phy/mdio_devres.ko
 kernel/drivers/net/phy/phy_package.ko
@@ -310,9 +311,9 @@ kernel/drivers/hid/hid-sony.ko
 kernel/drivers/hid/hid-sunplus.ko
 kernel/drivers/hid/hid-topseed.ko
 kernel/drivers/hid/usbhid/usbhid.ko
-kernel/drivers/platform/x86/wmi-bmof.ko
 kernel/drivers/platform/x86/eeepc-laptop.ko
 kernel/drivers/platform/wmi/wmi.ko
+kernel/drivers/platform/wmi/wmi-bmof.ko
 kernel/sound/soundcore.ko
 kernel/sound/core/snd.ko
 kernel/sound/core/snd-hwdep.ko
